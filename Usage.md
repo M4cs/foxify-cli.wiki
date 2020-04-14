@@ -6,6 +6,8 @@ Once you install Foxify you should now have access to the command `foxify`. This
 | backup | Backup your current userChrome files to the ackup directory. |
 | backup-clear | Delete the current backup. |
 | clear | Remove the active theme on your Firefox profile. |
+| get [git_url] [optional:theme_name] | Get a theme from a GitHub repo. |
+| remove [theme_name] | Remove theme from your theme directory. |
 | help | Display the help menu. |
 | restore | Restore your Firefox theme from a backup if one exists for your active profile. |
 | themes | See path to theme directory and available themes. |
@@ -15,6 +17,16 @@ Once you install Foxify you should now have access to the command `foxify`. This
 | info | Display info about Foxify and how to get themes. |
 
 # Common Command Combinations:
+
+Download A Theme From A Remote Repo w/ Custom Name:
+```
+foxify get <gitURL> AwesomeTheme
+```
+
+Remove A Theme:
+```
+foxify remove <theme_name>
+```
 
 Backup and Apply a Theme:
 ```
