@@ -14,3 +14,4 @@
 #### IV. [Usage](https://github.com/M4cs/foxify-cli/wiki/Usage)
   1. [**Command List**](https://github.com/M4cs/foxify-cli/wiki/Usage)
   2. [**Common Commands**](https://github.com/M4cs/foxify-cli/wiki/Usage#common-command-combinations)
+#### V. [Troubleshooting](https://github.com/M4cs/foxify-cli/wiki/Troubleshooting)
