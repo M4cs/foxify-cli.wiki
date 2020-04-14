@@ -1,2 +1,15 @@
 
 ![](https://camo.githubusercontent.com/ea1f9ad144dfc2fdea2bea6692033ba566069e59/68747470733a2f2f6d6263646e2e73666f322e63646e2e6469676974616c6f6365616e7370616365732e636f6d2f466f786966792e706e67)
+
+#### [Table of Contents](https://github.com/M4cs/foxify-cli/wiki)
+#### [Overview](https://github.com/M4cs/foxify-cli/wiki/Overview)
+- [**Description**](https://github.com/M4cs/foxify-cli/wiki/Overview)
+- [**Features**](https://github.com/M4cs/foxify-cli/wiki/Overview)
+- [**Where to Find Themes**](https://github.com/M4cs/foxify-cli/wiki/Overview)
+- [**Requirements**](https://github.com/M4cs/foxify-cli/wiki/Overview)
+#### [Getting Started](https://github.com/M4cs/foxify-cli/wiki/Getting-Started)
+- [**Installation**](https://github.com/M4cs/foxify-cli/wiki/Getting-Started#installing-foxify)
+- [**Adding Themes**](https://github.com/M4cs/foxify-cli/wiki/Getting-Started#adding-themes)
+#### [Usage](https://github.com/M4cs/foxify-cli/wiki/Usage)
+- [**Command List**](https://github.com/M4cs/foxify-cli/wiki/Usage)
+- [**Common Commands**](https://github.com/M4cs/foxify-cli/wiki/Usage#common-command-combinations)
